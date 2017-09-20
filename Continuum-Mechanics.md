@@ -1,7 +1,7 @@
 Small intro into Continuum Mechanics
 
-*The momentum equation
-*Constitutive relations
+* The momentum equation
+* Constitutive relations
 
 Reference: FEniCS Book
 
