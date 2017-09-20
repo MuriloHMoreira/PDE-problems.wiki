@@ -1,3 +1,16 @@
 Small intro into Continuum Mechanics
 
-Reference: Beer (?)
+*The momentum equation
+*Constitutive relations
+
+Reference: FEniCS Book
+
+
+***
+
+FEniCS aspects approached:
+
+* Using different meshes
+* Data structure in 3D
+* Successfully handling 3d plots through matplotlib
+* ...
