@@ -2,10 +2,10 @@ Small intro into Navier-Stokes...
 
 * Balance equations and relationship with linear elasticity
 * Common BCs: 
- * Dirichlet BC
- * Neumann BC
- * Robin BC
- * No slip, do nothing, etc...
+  * Dirichlet BC
+  * Neumann BC
+  * Robin BC
+  * No slip, do nothing, etc...
  * Numerical solution via finite elements -> Variational form
 
 * Aeronautics basics:
