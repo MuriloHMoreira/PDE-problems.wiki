@@ -18,6 +18,7 @@ Small intro into Navier-Stokes...
 The notebooks regarding the Navier-Stokes problems will introduce some interesting aspects of FEM with FEniCS. They are:
 * Suggested mesh generation workflow
 * Support softwares to mesh generation (gmsh, netgen, Abaqus, etc)
+* Understanding and use of different approaches to mark subdomains and boundaries
 * Mesh conversion between types
 * Implementations of different BC
 
